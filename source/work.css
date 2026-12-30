@@ -1,0 +1,466 @@
+/* Zigkite workspace.
+   Look: Trunnion Workshop, https://juw12.github.io/themes/#trunnion-workshop
+   Layout: the job ticket from the homepage. Four columns on every line: its name, two for what it says, one for what you can do.
+   Colour: only the tokens below. Rust marks what you can act on, and the budget. */
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(/fonts/IBMPlexSans-Regular-Latin1.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(/fonts/IBMPlexSans-SemiBold-Latin1.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Condensed";font-weight:600;font-display:swap;src:url(/fonts/IBMPlexSansCondensed-SemiBold-Latin1.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Condensed";font-weight:700;font-display:swap;src:url(/fonts/IBMPlexSansCondensed-Bold-Latin1.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url(/fonts/IBMPlexMono-Regular-Latin1.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(/fonts/IBMPlexMono-Medium-Latin1.woff2) format("woff2")}
+/* Arial at the width of the headline font, so nothing jumps while that font loads. */
+@font-face{font-family:"Condensed Stand-in";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold");size-adjust:88%}
+
+:root{
+  color-scheme:light;
+  --bg:#f3f4f5;
+  --surface:#ffffff;
+  --ink:#15181c;
+  --muted:#5b6570;
+  --line:#d7dbdf;
+  --accent:#b3460e;
+  --accent-ink:#ffffff;
+  --pass:#2e6b39;
+  --fail:#a3261b;
+  --display:"IBM Plex Sans Condensed","Condensed Stand-in","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --radius:4px;
+  --side:clamp(16px,2.2vw,28px);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--body)}
+[hidden]{display:none!important}
+.page{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,3.4vw,40px)}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,1.5rem + 2.2vw,3.2rem);line-height:1.02;letter-spacing:-.01em}
+h3{font-size:1.25rem;line-height:1.25}
+p,dl,dd,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+p,dd,small{white-space:pre-line}
+p,dd{text-wrap:pretty}
+small{font-size:.875rem;line-height:1.45;color:var(--muted)}
+b{font-weight:600}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+@media(hover:hover){
+  a:hover{text-decoration-thickness:2px}
+}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.zp{overflow-wrap:anywhere}
+/* Before the first page is drawn, the line at the very bottom waits below the screen. */
+#productDesk:empty{min-height:100vh}
+.bad{color:var(--fail)}
+
+/* What you can press. One solid button per screen, the rest read like links. */
+.zpBtn{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;border-radius:var(--radius);background:none;color:var(--accent);font:400 1rem/1.25 var(--body);text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;cursor:pointer}
+@media(hover:hover){
+  .zpBtn:hover{text-decoration-thickness:2px}
+}
+.zpBtn:disabled{color:var(--muted);text-decoration:none;cursor:default}
+.zpBtn.hot{justify-content:center;min-height:48px;padding:10px 20px;background:var(--accent);color:var(--accent-ink);font-weight:600;text-align:center;text-decoration:none}
+@media(hover:hover){
+  .zpBtn.hot:hover{background:var(--ink)}
+}
+.zpBtn.hot:disabled{background:var(--line);color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+
+/* The box on a paper form */
+.box{display:inline-block;flex:none;position:relative;width:15px;height:15px;border:1.5px solid currentColor;vertical-align:-2px}
+.box.on::after{content:"";position:absolute;left:3px;top:-4px;width:6px;height:13px;border:solid var(--accent);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.box.part::after{content:"";position:absolute;inset:0 50% 0 0;background:currentColor}
+.box.no::before,.box.no::after{content:"";position:absolute;left:-2px;top:4.5px;width:16px;height:3px;background:var(--fail);transform:rotate(45deg)}
+.box.no::after{transform:rotate(-45deg)}
+.mark{display:inline-flex;align-items:baseline;gap:8px;font:400 .9375rem/1.4 var(--body)}
+.mark .box{translate:0 2px}
+
+/* Header */
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;min-height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-right:auto;font:700 1.5rem/1 var(--display);color:var(--ink);text-decoration:none}
+#cloudNotice{font-size:.9375rem;color:var(--muted)}
+#cloudNotice.issue{order:3;flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-block:8px;border-top:2px solid var(--fail);color:var(--fail);font-weight:600}
+.top:has(#cloudNotice.issue){position:sticky;top:0;z-index:5;background:var(--bg)}
+#accountBar{position:relative}
+#accountBar summary{display:flex;align-items:center;min-height:48px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;list-style:none;cursor:pointer}
+#accountBar summary::-webkit-details-marker{display:none}
+#accountBar .slim{display:none}
+.panel{position:absolute;z-index:3;right:0;top:100%;width:min(27rem,calc(100vw - 32px));padding:18px 20px 12px;background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius)}
+.panel>*+*{margin-top:10px}
+
+/* Page heading */
+.heading{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;padding-block:clamp(10px,1.6vw,22px) 18px}
+.heading>div{flex:1 1 20rem;min-width:0}
+.heading p{margin-top:6px;color:var(--muted)}
+.heading>.which{flex:0 1 auto;display:flex;align-items:flex-end;gap:0 24px}
+.which .zpBtn{flex:none}
+.productPicker{flex:0 1 20rem;min-width:0;font-size:.875rem;color:var(--muted)}
+.productPicker select{color:var(--ink);font-size:1rem}
+.pitch{padding-block:6px clamp(18px,1.9vw,24px)}
+.pitch h1{font-size:clamp(2.5rem,1.2rem + 3.9vw,4.45rem);line-height:1.04;letter-spacing:-.015em}
+.pitch p{margin-top:.75rem;font-size:clamp(1rem,.8rem + .4vw,1.125rem);line-height:1.45;text-wrap:pretty}
+
+/* Paper */
+.ticket{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius)}
+.strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 24px;padding:10px var(--side);border-bottom:2px solid var(--ink)}
+.strip h2{font-size:1.4rem;line-height:1.2}
+.strip p{font-size:.9375rem;color:var(--muted)}
+.strip .zpBtn{flex:none;min-width:44px;justify-content:flex-end}
+#practiceCase{margin-top:clamp(32px,4vw,48px)}
+
+#expiryCard{margin-bottom:clamp(10px,1.6vw,24px)}
+
+/* The five steps */
+.zpSteps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+.zpSteps>*{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1px 10px;align-content:start;align-items:baseline;padding:13px 10px 14px var(--side)}
+.zpSteps>*+*{border-left:1px solid var(--line)}
+.zpSteps span{font:600 1.0625rem/1.3 var(--body)}
+.zpSteps small{grid-column:2}
+.zpSteps .box{translate:0 1px}
+.zpStep{border-radius:0;color:var(--ink);text-decoration:none}
+@media(hover:hover){
+  .zpStep:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+}
+.zpStep.chosen{background:var(--ink);color:var(--accent-ink)}
+.zpStep.chosen small{color:var(--line)}
+.zpStep.chosen .box::after{border-color:currentColor}
+.zpStep.chosen .box.no::before,.zpStep.chosen .box.no::after{background:currentColor}
+.zpStep:focus-visible{outline-offset:-5px}
+.zpStep.chosen:focus-visible{outline-color:currentColor}
+
+/* One line of the ticket */
+.band{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.band>*{min-width:0;padding:16px var(--side)}
+.band>:first-child{border-right:1px solid var(--line)}
+.band>h2{font:600 1rem/1.5 var(--body)}
+.band>.say{grid-column:2/4}
+.band>.say:where(:last-child){grid-column:2/-1}
+.band>.act{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.band>.act:has(>[hidden]:only-child){display:none}
+.ticket>*+.band,.zpContent>*+*,#ideaForm{border-top:1px solid var(--line)}
+.zpSteps+.band{border-top:0!important}
+.say>*+*{margin-top:8px}
+.say>:empty{margin-top:0}
+.say p{max-width:64ch}
+.say>small{display:block}
+.act .zpBtn:not(.hot){margin-block:-10px}
+.act .zpBtn:not(.hot)+.zpBtn:not(.hot){margin-top:2px}
+.actions{display:flex;flex-wrap:wrap;gap:0 24px;padding:6px var(--side)}
+
+/* What to do next */
+.next>*{padding-block:22px 24px}
+.next .tag b,.next .tag span{display:block}
+.next .tag span{color:var(--muted)}
+.next h2{font-size:clamp(1.6rem,1.25rem + 1.3vw,2.1rem);line-height:1.1}
+.act>.hot{width:100%}
+.act:has(>.hot){gap:8px}
+.count{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:4px}
+.count .row{display:inline-flex;flex-wrap:wrap;gap:8px}
+.count .box{width:22px;height:22px}
+.count .box.on::after{left:5px;top:-5px;width:9px;height:19px;border-width:0 4px 4px 0}
+
+/* Four figures */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats>div{min-width:0;padding:14px var(--side) 16px}
+.stats>*{border-right:1px solid var(--line)}
+.stats>:last-child{border-right:0}
+.stats span{display:block;font-size:.875rem;color:var(--muted)}
+.stats strong{display:block;font:700 clamp(1.45rem,1.1rem + 1.1vw,1.9rem)/1.2 var(--display);font-variant-numeric:tabular-nums}
+.stats small{display:block;text-wrap:balance}
+.stats .risk strong{color:var(--fail)}
+.stats .gap .zpBtn{margin-top:2px;text-align:left}
+
+/* Cash per supplier. The rust line is the budget and runs through every row. */
+.scale>*{padding-block:12px 6px}
+.scale>:last-child{grid-column:2/4;position:relative;margin-inline:var(--side);padding-inline:0;font-size:.875rem;color:var(--accent)}
+.scale span{position:absolute;left:max(var(--at),11rem);translate:-100% 0;padding-right:8px;white-space:nowrap}
+.scale>:first-child{font-size:.875rem;color:var(--muted)}
+.bar>*{padding-block:10px 14px}
+.bar h3{font-size:1.25rem}
+.run{grid-column:2/4;position:relative;display:flex;align-items:center;margin-inline:var(--side);padding-inline:0!important}
+.run i{display:block;flex:none;height:28px;background:var(--ink)}
+.run i.over{background:none;border:1px solid var(--muted);border-left:0}
+.run::after,.scale>:last-child::after{content:"";position:absolute;top:0;bottom:0;left:var(--at);width:2px;margin-left:-2px;background:var(--accent)}
+.unlimited .run::after,.unlimited .scale>:last-child::after{content:none}
+.sum strong{display:block;font:700 1.6rem/1.15 var(--display);font-variant-numeric:tabular-nums}
+.sum span{display:block;font-size:.875rem;line-height:1.45}
+.sum span:not(.bad){color:var(--muted)}
+
+/* Notes and pairs of facts */
+.facts>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:2px 20px;padding-block:9px}
+.facts>div+div{border-top:1px solid var(--line)}
+.say>.facts:first-child>div:first-child{padding-top:0}
+.say>.facts:last-child>div:last-child{padding-bottom:0}
+.facts dt{color:var(--muted)}
+.facts dd small{display:block}
+.facts dt .mark{color:var(--ink)}
+.said{font-size:1.125rem;line-height:1.45}
+/* Your own words, kept where you look for them */
+.wrote{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.wrote figcaption{color:var(--muted)}
+.wrote blockquote{margin:2px 0 0;max-width:64ch;white-space:pre-line}
+.wrote .zpPhoto{margin-top:12px;max-height:180px}
+details summary{min-height:44px;align-content:center;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;cursor:pointer}
+details>*+*{margin-top:8px}
+details ul{padding-left:1.1em;list-style:disc}
+.zpPhoto{display:block;max-width:100%;max-height:340px;object-fit:contain;border-radius:var(--radius)}
+
+/* Quotes and samples side by side. Their rows line up. */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair>article{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;min-width:0;padding:18px var(--side) 8px}
+.pair>.sampleCard{grid-row:span 4}
+.pair>:nth-child(even){border-left:1px solid var(--line)}
+.pair>:nth-child(n+3){border-top:1px solid var(--line)}
+.pair>:last-child:nth-child(odd){grid-column:1/-1}
+.pair header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:4px 20px}
+.pair h3{font-size:1.5rem;line-height:1.2}
+.pair .who{flex:1 1 9rem;justify-content:flex-start;min-width:0}
+.pair header>.mark{flex:none}
+.pair .sum{flex:none;margin-left:auto;text-align:right}
+.pair article>p{padding-block:4px 14px}
+.pair .stats{border-block:1px solid var(--line)}
+.pair .stats>div{padding:10px 10px 12px}
+.pair .stats>:first-child{padding-left:0}
+.pair .stats strong{font-size:1.3rem}
+.pair .stats span{white-space:nowrap}
+.verdict{padding-block:14px 6px}
+.verdict .mark{display:flex}
+.verdict p{font-size:.9375rem;color:var(--muted)}
+.pair .actions{align-items:center;padding:14px 0 12px}
+.larger{width:100%;margin-top:14px;border-collapse:collapse;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+.larger caption{padding-bottom:2px;font-weight:600;text-align:left}
+.larger :is(th,td){padding:7px 12px 7px 0;border-bottom:1px solid var(--line);font-weight:400;text-align:left;vertical-align:baseline}
+.larger :is(th,td):last-child{padding-right:0}
+.larger thead th{padding-block:2px;font-size:.875rem;color:var(--muted)}
+.larger td small{display:block}
+.larger small.bad{color:var(--fail)}
+.checks li{display:grid;align-items:baseline;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:2px 20px;padding-block:9px;border-bottom:1px solid var(--line)}
+.checks li:first-child{padding-top:0}
+.past{padding-block:14px;border-top:1px solid var(--line)}
+.past>*+*{margin-top:4px}
+.past:last-child{padding-bottom:0}
+.topics li{display:grid;grid-template-columns:minmax(0,2fr) 2ch minmax(0,3fr);gap:16px;align-items:center;padding-block:5px}
+.topics i{height:10px;background:var(--ink)}
+.reply .who h3{font:500 1.0625rem/1.4 var(--mono)}
+
+/* A long count of yes replies */
+progress{appearance:none;-webkit-appearance:none;display:block;flex:1 1 12rem;width:100%;height:10px;border:1px solid var(--ink);background:none}
+progress::-webkit-progress-bar{background:none}
+progress::-webkit-progress-value{background:var(--ink)}
+progress::-moz-progress-bar{background:var(--ink)}
+
+/* Blanks to fill in */
+.zpFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;align-items:end;margin-block:18px}
+.zpWide{grid-column:1/-1}
+.zp label{display:block;font-weight:600}
+.zp :where(input:not([type=checkbox],[type=file]),select,textarea){display:block;width:100%;min-width:0;min-height:44px;padding:6px 0;border:0;border-bottom:1px solid var(--muted);border-radius:0;background:none;color:var(--ink);font:400 1.0625rem/1.4 var(--body)}
+.zp input[type=number]{appearance:textfield;-moz-appearance:textfield;font-family:var(--mono);font-weight:500}
+.zp input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.zp select{appearance:none;-webkit-appearance:none;padding-right:26px;background:url(/chevron.svg) no-repeat right 2px center/14px 9px;text-overflow:ellipsis;cursor:pointer}
+.zp textarea{resize:vertical}
+.zp :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+@media(hover:hover){
+  .zp :is(input:not([type=checkbox],[type=file]),select,textarea):hover{border-bottom-color:var(--ink)}
+}
+.zp :is(input:not([type=checkbox],[type=file]),select,textarea):focus{outline:0;border-bottom:3px solid var(--accent);padding-bottom:4px}
+.zp input[readonly]{color:var(--muted)}
+.zp label.tick{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:400;cursor:pointer}
+/* The square is 20 px. What you can press around it is as tall as a button. */
+input[type=checkbox]{--press:44px;appearance:none;-webkit-appearance:none;flex:none;position:relative;width:var(--press);height:var(--press);margin:0 calc(20px - var(--press)) 0 0;border:0;border-radius:0;background:none;cursor:pointer}
+input[type=checkbox]::before{content:"";position:absolute;left:0;top:calc(50% - 10px);box-sizing:border-box;width:20px;height:20px;border:1.5px solid var(--ink);background:var(--surface)}
+input[type=checkbox]:checked::after{content:"";position:absolute;left:6.5px;top:calc(50% - 13.5px);width:8px;height:17px;border:solid var(--accent);border-width:0 3.5px 3.5px 0;transform:rotate(40deg)}
+input[type=checkbox]:focus-visible{outline:0}
+input[type=checkbox]:focus-visible::before{outline:3px solid var(--accent);outline-offset:2px}
+input[type=file]{display:block;width:100%;margin-top:4px;padding-block:3px;font-weight:400;font-size:.9375rem;color:var(--muted)}
+input[type=file]::file-selector-button{min-height:44px;margin-right:14px;padding:8px 16px;border:1px solid var(--ink);border-radius:var(--radius);background:none;color:var(--ink);font:600 .9375rem/1.2 var(--body);cursor:pointer}
+.studyError{color:var(--fail);font-weight:600}
+fieldset{min-width:0;margin:0;padding:0;border:0}
+legend{padding:0}
+.prices legend{margin-bottom:8px;font:700 1.25rem/1.25 var(--display)}
+.priceRow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:end}
+#priceRows>*+*{margin-top:6px}
+.prices .tools{margin-top:6px}
+.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.zp legend{font-weight:600}
+.prices legend{font-weight:700}
+.studyError:empty{display:none}
+
+/* Dialog: a second sheet on top of the ticket */
+#productEdit{width:min(660px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;overflow:auto;scroll-padding-block:116px 32px;background:var(--surface);color:var(--ink);border:2px solid var(--ink);border-radius:var(--radius)}
+#zpTitle:focus{outline:0}
+#productEdit::backdrop{background:rgb(21 24 28/.55)}
+#productEdit .strip{position:sticky;top:0;z-index:2;flex-wrap:nowrap;background:var(--surface)}
+.sheetBody{padding:18px var(--side) 22px}
+.sheetBody>*+*{margin-top:12px}
+.sheetBody>p{max-width:62ch}
+.sheetBody>small{display:block}
+.sheetBody .stats{margin-inline:calc(var(--side)*-1);margin-top:-18px;border-bottom:1px solid var(--line)}
+.sheetBody .stats strong{font-size:1.45rem}
+.sheetBody .stats>div{padding-inline:14px}
+.sheetBody .stats>:first-child{padding-left:var(--side)}
+.sheetBody .facts{border-bottom:1px solid var(--line)}
+.send{margin-top:20px}
+.listing,.backupCheck{padding-block:14px 4px;border-top:1px solid var(--line)}
+.backupCheck{padding-bottom:14px}
+.listing .actions{padding:0}
+.zp textarea.zpDraft{min-height:16rem;padding:14px 16px;border:1px solid var(--muted);border-radius:var(--radius);font-size:1rem;field-sizing:content}
+.send{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+
+/* A supplier's message on top of the quote form, and their words under each blank it filled. */
+.paste,#readResult{margin-inline:calc(var(--side)*-1);padding:0 var(--side) 14px;border-bottom:1px solid var(--line)}
+.sheetBody>.paste:first-child{margin-top:-8px}
+#readResult{padding-top:4px}
+#readTitle:focus{outline:0}
+#readResult ul{padding-left:1.1em;list-style:disc}
+#readResult li+li{margin-top:4px}
+.zp #readResult .zpDraft{min-height:0}
+.source{display:block;padding-top:4px;font-weight:400}
+.priceRow .source{grid-column:1/-1}
+@supports(grid-template-rows:subgrid){
+  /* Name, blank and source sit on rows of their own, so two blanks side by side stay level. */
+  .read .zpFields{row-gap:0}
+  .read .zpFields>*{margin-bottom:18px}
+  .read :is(#rateBox,#rateDate):not([hidden]){display:contents}
+  .read .zpFields :is(.zpFields>label,div>label:not(.tick)){display:grid;grid-row:span 3;grid-template-rows:subgrid;margin-bottom:18px}
+}
+
+/* Under the ticket */
+.productFooter{margin-top:20px}
+.productFooter .zpBtn,.foot a{color:var(--ink)}
+.productFooter b{min-width:9.5rem}
+.productFooter small{margin-left:auto}
+.foot{display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;margin-top:clamp(40px,6vw,72px);padding-block:20px 36px;font-size:.9375rem;color:var(--muted)}
+.foot span{margin-right:auto}
+.foot a{display:inline-flex;align-items:center;min-height:44px}
+
+@media(max-width:1080px){
+  .ticket .band{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+  .ticket .band>*{grid-column:2}
+  .ticket .band>:first-child{grid-column:1;grid-row:1/span 3}
+  .band>.act{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0 24px;padding:0 var(--side) 10px}
+  .act .zpBtn:not(.hot),.act .zpBtn:not(.hot)+.zpBtn:not(.hot){margin-block:0}
+  .act>.hot{width:auto}
+  .next .act{gap:8px 24px;padding-bottom:22px}
+  .next .say:not(:last-child){padding-bottom:14px}
+  .bar .run{padding-block:14px 0}
+  .bar .sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;padding:4px var(--side) 14px}
+  .run::after{bottom:-4px}
+  .scale>:last-child{grid-row:1/span 3}
+  .pair .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pair .stats>:nth-child(even){border-right:0}
+  .pair .stats>:nth-child(n+3){border-top:1px solid var(--line)}
+  .pair .stats>:nth-child(odd){padding-left:0}
+}
+@media(max-width:760px){
+  .pitch h1{line-height:1}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .pair>article{display:block}
+  .pair>:nth-child(even){border-left:0}
+  .pair>*+*{border-top:1px solid var(--line)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats>:nth-child(even){border-right:0}
+  .stats>:nth-child(n+3){border-top:1px solid var(--line)}
+  .sheetBody .stats>:nth-child(odd){padding-left:var(--side)}
+  .zpSteps>*{grid-template-columns:minmax(0,1fr);justify-items:start;gap:4px;padding:10px 4px 9px 9px}
+  .zpSteps>:first-child{padding-inline:var(--side) 9px}
+  .zpSteps span{font:600 clamp(.8125rem,5vw - .1875rem,1.0625rem)/1.3 var(--display);white-space:nowrap}
+  .zpSteps small{display:none}
+  .zpStep .box{translate:0 0}
+}
+@media(min-width:360px) and (max-width:760px){
+  /* The four facts of a quote fit on one row, so the next supplier's total is still on the first screen. */
+  .pair .stats{grid-template-columns:repeat(4,auto)}
+  .pair .stats>div{padding:9px clamp(6px,2vw,8px) 10px}
+  .pair .stats>:first-child{padding-left:0}
+  .pair .stats>:nth-child(2){border-right:1px solid var(--line)}
+  .pair .stats>:nth-child(n+3){border-top:0}
+  .pair .stats>:nth-child(3){padding-left:clamp(6px,2vw,8px)}
+  .pair .stats>:last-child{padding-right:0}
+  .pair .stats strong{font-size:1.125rem;line-height:1.3;overflow-wrap:normal}
+}
+@media(max-width:640px){
+  #accountBar .wide{display:none}
+  #accountBar .slim{display:inline}
+  .top{gap:0 16px;min-height:60px}
+  #cloudNotice{font-size:.875rem}
+  .ticket .band{grid-template-columns:minmax(0,1fr)}
+  .ticket .band>*,.ticket .band>:first-child{grid-column:1;grid-row:auto}
+  .band>:first-child{border-right:0;padding-bottom:0}
+  .band>.say{padding-top:6px}
+  .band>.say:not(:last-child){padding-bottom:6px}
+  .band>.say:has(+.act>[hidden]:only-child){padding-bottom:16px}
+  .band>.act{padding-top:0}
+  .next .tag{display:flex;flex-wrap:wrap;gap:0 10px;padding-bottom:0}
+  .next .say{padding-top:8px}
+  .next .say:not(:last-child){padding-bottom:16px}
+  /* One solid button per screen, always as wide as its box: the same place for the thumb on every step. */
+  .zpBtn.hot{width:100%}
+  .band:not(.next)>.act .hot{margin-block:8px 6px}
+  /* One link sits next to the name of its line, so the line stays short. */
+  .ticket .band:not(.next):has(>.act>.zpBtn:only-child:not(.hot)){grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .ticket .band:not(.next):has(>.act>.zpBtn:only-child:not(.hot))>:first-child{padding-block:12px}
+  .ticket .band:not(.next):has(>.act>.zpBtn:only-child:not(.hot))>.act{grid-area:1/2;padding:0 var(--side) 0 0}
+  .ticket .band:not(.next):has(>.act>.zpBtn:only-child:not(.hot))>.say{grid-area:2/1/auto/-1;padding-block:0 16px}
+  .who{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px}
+  .scale>:first-child{display:none}
+  .scale>:last-child{height:2.2rem}
+  .unlimited .scale{display:none}
+  .bar .who{padding-top:14px}
+  .bar .run{padding-block:8px 0}
+  .bar .sum{padding-top:6px}
+  .zpFields{gap:18px 20px}
+  .zpFields>:not(:has(>input[type=number])),.zpFields>:not(.num)+.num:not(:has(+.num)){grid-column:1/-1}
+  .facts>div,.checks li{grid-template-columns:minmax(0,1fr)}
+  .heading>.which{flex-basis:100%;gap:0 16px}
+  .productPicker{flex:1 1 0}
+  .productPicker span{display:none}
+  .productFooter b{flex:1 0 100%;margin-top:14px}
+  .productFooter small{margin:8px 0 0}
+}
+/* A whole sentence about saving gets a line of its own. Between the name and the button it would stand six lines high. */
+@media(max-width:900px){
+  .top:has(.long):not(:has(.issue)){flex-wrap:wrap}
+  #cloudNotice.long:not(.issue){order:3;flex:1 0 100%;padding-bottom:10px;line-height:1.35;text-align:left}
+}
+@media(max-width:540px){
+  .zpSteps{grid-template-columns:auto repeat(4,minmax(0,1fr))}
+}
+@media(max-width:400px){
+  .zpSteps{grid-template-columns:repeat(5,minmax(48px,auto))}
+  .top:not(:has(.issue)){flex-wrap:nowrap}
+  #cloudNotice:not(.issue){line-height:1.25;text-align:right;text-wrap:balance}
+  .larger{font-size:.9375rem}
+  .larger :is(th,td){padding-right:8px}
+}
+@media(max-width:350px){
+  .zpSteps>*{padding-inline:6px 2px}
+  .zpSteps>:first-child{padding-inline:12px 4px}
+  /* "IDR 26,350,000" has to stay one number on the narrowest phones. */
+  .stats strong,.sheetBody .stats strong{font-size:1.2rem}
+}
+
+/* A finger needs more room than a mouse. */
+@media(pointer:coarse){
+  .zpBtn,.foot a,details summary,.zp label.tick,.zp :is(input:not([type=checkbox],[type=file]),select,textarea),input[type=file]::file-selector-button{min-height:48px}
+  .strip .zpBtn{min-width:48px}
+  input[type=checkbox]{--press:48px}
+}
+
+@media print{
+  @page{margin:14mm}
+  html{font-size:13px}
+  body{background:none}
+  .page{max-width:none;padding:0}
+  .top>:not(.brand),.foot,.productFooter,.zpBtn:not(.zpStep),.actions,.act,.productPicker,details:not([open]){display:none!important}
+  .band>.say{grid-column:2/-1!important}
+  .band>*{padding-block:9px}
+  .next>*{padding-block:12px}
+  .stats>div{padding-block:8px 10px}
+  .ticket{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .ticket,.box,.run i{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .band,.stats,.pair>article,.past{break-inside:avoid}
+  .zpStep.chosen{background:none;color:var(--ink)}
+  .zpStep.chosen small{color:var(--muted)}
+  .zpStep.chosen .box::after{border-color:var(--accent)}
+}

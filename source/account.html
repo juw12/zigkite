@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-edition="account">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Zigkite, 30 days free</title>
+<link rel="stylesheet" href="{{site}}/workspace/assets/{{work.css}}" integrity="{{work.css integrity}}" crossorigin="anonymous">
+<script defer src="{{site}}/workspace/assets/{{storage.js}}" integrity="{{storage.js integrity}}" crossorigin="anonymous"></script>
+<script defer src="{{site}}/workspace/assets/{{demand.js}}" integrity="{{demand.js integrity}}" crossorigin="anonymous"></script>
+<script defer src="{{site}}/workspace/assets/{{quotes.js}}" integrity="{{quotes.js integrity}}" crossorigin="anonymous"></script>
+<script defer src="{{site}}/workspace/assets/{{start.js}}" integrity="{{start.js integrity}}" crossorigin="anonymous"></script>
+</head>
+<body class="productMode" data-desk="{{site}}/workspace/assets/{{desk.js}}" data-integrity="{{desk.js integrity}}">
+<header class="page top">
+<a class="brand" href="{{site}}/" target="_top"><img src="{{site}}/mark.svg" alt="" width="30" height="32">Zigkite</a>
+<div id="cloudNotice" role="status" hidden><span id="cloudMessage">Opening workspace…</span><button type="button" class="zpBtn" id="recover" hidden>Download unsaved copy</button><button type="button" class="zpBtn" id="reload" hidden>Reload</button></div>
+<div id="accountBar" hidden>
+<details>
+<summary><span class="wide">Saving and backups</span><span class="slim">Backups</span></summary>
+<div class="panel">
+<p>Your products are kept with Google, and only the account you signed in with can open them. A public link does not share them.</p>
+<p>There is room for 120 KB. Keep a backup file, and leave out customer details and confidential artwork.</p>
+<p>Zigkite records a non-public sign-in identifier and your trial dates, to keep to ten places. Closing the trial deletes your products and leaves a marker that the place was used.</p>
+<div class="tools"><button type="button" class="zpBtn" data-do="backup" data-i="">Backup &amp; restore</button><button type="button" class="zpBtn" id="removeWorkspace">Close my trial and delete my products</button></div>
+<small id="deleteStatus" role="status"></small>
+</div>
+</details>
+</div>
+</header>
+<noscript><p class="page">This workspace needs JavaScript. For the pilot, write to <a href="mailto:juwpegatron@gmail.com">juwpegatron@gmail.com</a>.</p></noscript>
+<main id="enrollCard" class="page zp" aria-labelledby="trialTitle">
+<section class="pitch">
+<h1 id="trialTitle">Keep your orders in your Google account.</h1>
+<p>Each order gets one page: what buyers would pay, how much cash each supplier needs, whether the sample passed and why you chose.</p>
+</section>
+<div class="ticket">
+<section class="band"><h2>Sign-in</h2><div class="say"><p id="enrollMessage" role="status">Checking your Google sign-in…</p></div></section>
+<form id="enrollForm" class="band next" hidden><div class="tag"><b>30 days free</b><span>No card</span></div><div class="say"><label class="tick"><input type="checkbox" id="acceptTrial" required><span>Start my free 30 days and keep my planning records in this Google-hosted workspace.</span></label></div><div class="act"><button id="enrollButton" class="zpBtn hot" type="submit">Start my 30 days</button></div></form>
+<section class="band"><h2>Price</h2><div class="say"><p>Free for 30 days from the day you accept. There is no payment, and nothing renews by itself.</p></div></section>
+<section class="band"><h2>After 30 days</h2><div class="say"><p>You can still read, download or delete your products.</p></div></section>
+<section class="band"><h2>Who can see them</h2><div class="say"><p>Only the Google account you use here. One person for each workspace.</p></div></section>
+<section class="band"><h2>Where they are kept</h2><div class="say"><p>With Google, up to 120 KB for each workspace. Keep a backup file, and leave out customer details and confidential artwork.</p></div></section>
+<section class="band"><h2>No sign-in?</h2><div class="say"><p><a href="{{site}}/workspace/" target="_top">Use the workspace in this browser</a></p></div></section>
+</div>
+</main>
+<section id="expiryCard" class="page zp" aria-label="Trial ended" hidden>
+<div class="ticket"><div class="band next"><div class="tag"><b>Trial ended</b></div><div class="say"><h2>Your 30 days are over.</h2><p id="expiredWords">You can still read your products here and download them. Nothing was charged.</p><small id="expiredNote" role="status"></small></div><div class="act"><button type="button" class="zpBtn hot" id="expiredExport">Download my products</button></div></div></div>
+</section>
+<main id="productDesk" class="page zp" data-role="owner" hidden></main>
+<dialog id="productEdit" class="zp" aria-labelledby="zpTitle"></dialog>
+<template id="closedCard">
+<header class="page top"><a class="brand" href="{{site}}/" target="_top"><img src="{{site}}/mark.svg" alt="" width="30" height="32">Zigkite</a></header>
+<main class="page zp">
+<section class="pitch"><h1>Your trial is closed.</h1><p role="status">The products saved for this account were removed. Files you downloaded stay with you.</p></section>
+<div class="ticket"><section class="band"><h2>Keep going?</h2><div class="say"><p><a href="{{site}}/workspace/" target="_top">Use the workspace in this browser</a></p></div></section></div>
+</main>
+</template>
+<script id="releaseHistory" type="application/json">{{releases}}</script>
+<footer class="page foot"><span><b id="accessLabel">30 days free</b>. Zigkite never places an order or charges you.</span><a href="{{site}}/#pilot" target="_top">Ask about a team workspace</a></footer>
+</body>
+</html>

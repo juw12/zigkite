@@ -1,0 +1,3409 @@
+{
+ "about": "Messages from printers, made up for this check, with the answer a buyer would write down. No customer data.",
+ "groups": {
+  "first": "61 messages, answers written before the first run",
+  "second": "75 harder messages; 9 expected answers were corrected after reading them again, both versions are judged by the same list",
+  "fresh": "48 messages written after the last change to the reader, so it could not be made to fit them"
+ },
+ "currency": "USD",
+ "today": "2026-12-23",
+ "messages": [
+  {
+   "group": "first",
+   "name": "id tiers",
+   "text": "Halo kak, untuk buku A5 100 lembar softcover:\n100 pcs = Rp 25.000/pcs\n300 pcs = Rp 21.000/pcs\n500 pcs = Rp 18.500/pcs\nBelum termasuk ongkir. Pengerjaan 7-10 hari kerja.",
+   "want": {
+    "rows": [
+     [
+      100,
+      25000
+     ],
+     [
+      300,
+      21000
+     ],
+     [
+      500,
+      18500
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null,
+    "days": [
+     10,
+     14
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "alibaba exw",
+   "text": "Min order 500pcs, unit price USD 1.25 EXW. Setup fee USD 80. Production time 15-20 days after sample approval. Quotation valid for 30 days.",
+   "want": {
+    "rows": [
+     [
+      500,
+      1.25
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 80,
+    "days": [
+     20,
+     20
+    ],
+    "until": "2027-01-22"
+   },
+   "accepted": {
+    "rows": [
+     [
+      500,
+      1.25
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": 20,
+    "until": "2027-01-22"
+   }
+  },
+  {
+   "group": "first",
+   "name": "semicolon tiers",
+   "text": "1000pcs: $0.98/pc; 3000pcs: $0.85/pc; 5000pcs: $0.79/pc. Mold fee $150, shipping by sea $320.",
+   "want": {
+    "rows": [
+     [
+      1000,
+      0.98
+     ],
+     [
+      3000,
+      0.85
+     ],
+     [
+      5000,
+      0.79
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 470
+   }
+  },
+  {
+   "group": "first",
+   "name": "uk totals",
+   "text": "Hi,\nWe can do 250 copies for £1,150 or 500 copies for £1,780. Delivery £45. Turnaround 10 working days.\nThanks,\nPriya",
+   "want": {
+    "rows": [
+     [
+      250,
+      1150
+     ],
+     [
+      500,
+      1780
+     ]
+    ],
+    "whole": true,
+    "currency": "GBP",
+    "extra": 45,
+    "days": [
+     10,
+     14
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "price before quantity",
+   "text": "Price is $3.60 each for 300, or $3.20 if you take 500.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "id rb",
+   "text": "Harga per pcs 12rb untuk 500, 10rb untuk 1000. DP 50%, pelunasan sebelum kirim.",
+   "want": {
+    "rows": [
+     [
+      500,
+      12000
+     ],
+     [
+      1000,
+      10000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "sample fee",
+   "text": "MOQ 300, FOB Shenzhen US$2.10. Sample fee US$40, refundable when you order.",
+   "want": {
+    "rows": [
+     [
+      300,
+      2.1
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "ongkir and ppn",
+   "text": "Untuk 1.000 pcs @ Rp8.750, ongkos kirim Rp 350.000. Harga belum termasuk PPN 11%.",
+   "want": {
+    "rows": [
+     [
+      1000,
+      8750
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": 350000
+   }
+  },
+  {
+   "group": "first",
+   "name": "table line",
+   "text": "Quantity: 300\nUnit price: 3.60\nTotal: 1,080.00 USD",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "spec numbers",
+   "text": "A5, 120gsm, 96 pages, 300 pcs: $3.60",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "size and weeks",
+   "text": "Size 14 x 21 cm, 80 sheets. 200 units at $4.10/unit + $55 setup + $40 shipping. 3 weeks.",
+   "want": {
+    "rows": [
+     [
+      200,
+      4.1
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 95,
+    "days": [
+     21,
+     21
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "phone number",
+   "text": "Bisa WA ke +62 812-3456-7890 ya. 500 pcs Rp 15.000",
+   "want": {
+    "rows": [
+     [
+      500,
+      15000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "office closed",
+   "text": "Our office closes 24-26 December. 300 pcs at $3.60 each, ready in 18 days.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "days": [
+     18,
+     18
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "dash comma",
+   "text": "Rp. 18.500,-/pcs min 100 pcs",
+   "want": {
+    "rows": [
+     [
+      100,
+      18500
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "ribu",
+   "text": "harga satuan 15 ribu, minimal 200 pcs, cetak 5 hari, kirim 2 hari",
+   "want": {
+    "rows": [
+     [
+      200,
+      15000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "days": [
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "jt total",
+   "text": "1jt untuk 50 pcs",
+   "want": {
+    "rows": [
+     [
+      50,
+      1000000
+     ]
+    ],
+    "whole": true,
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "2,5jt",
+   "text": "2,5jt untuk 100 pcs, belum ongkir",
+   "want": {
+    "rows": [
+     [
+      100,
+      2500000
+     ]
+    ],
+    "whole": true,
+    "currency": "IDR",
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "at sign",
+   "text": "Quote: 500 @ 1.95, 1000 @ 1.60, 2000 @ 1.35 (USD). Plates $120 one-time.",
+   "want": {
+    "rows": [
+     [
+      500,
+      1.95
+     ],
+     [
+      1000,
+      1.6
+     ],
+     [
+      2000,
+      1.35
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 120
+   },
+   "accepted": {
+    "rows": [
+     [
+      500,
+      1.95
+     ],
+     [
+      1000,
+      1.6
+     ],
+     [
+      2000,
+      1.35
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "old price",
+   "text": "300 pcs $3.60 each (was $3.90)",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "in words",
+   "text": "If you order 300 pieces the price is 3.60 dollars a piece.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "with equals",
+   "text": "300 @ $3.60 = $1,080\n500 @ $3.20 = $1,600",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "labelled list",
+   "text": "Unit price: $3.60\nMOQ: 300pcs\nLead time: 24 days\nSetup: $40\nShipping: $50",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 90,
+    "days": [
+     24,
+     24
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "whatsapp export",
+   "text": "[23/12/26 09.14] Pak Budi Percetakan: Siap kak\n[23/12/26 09.15] Pak Budi Percetakan: 500 pcs 9.500/pcs, 1000 pcs 8.200/pcs\n[23/12/26 09.16] Pak Budi Percetakan: ongkir 120rb, 12 hari",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ],
+     [
+      1000,
+      8200
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": 120000,
+    "days": [
+     12,
+     12
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "currency behind",
+   "text": "3.60 USD/pc for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "sgd",
+   "text": "SGD 4.20 each, 200 pcs, delivery SGD 25",
+   "want": {
+    "rows": [
+     [
+      200,
+      4.2
+     ]
+    ],
+    "whole": false,
+    "currency": "SGD",
+    "extra": 25
+   }
+  },
+  {
+   "group": "first",
+   "name": "ringgit",
+   "text": "RM 3.50 per pc, min 500",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.5
+     ]
+    ],
+    "whole": false,
+    "currency": "MYR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "per 100 id",
+   "text": "Rp 1.250.000 per 100 pcs",
+   "want": {
+    "rows": [
+     [
+      100,
+      1250000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   },
+   "accepted": {
+    "rows": [
+     [
+      null,
+      12500
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "per 100 en",
+   "text": "$360 per 100, minimum 300",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "total incl shipping",
+   "text": "300 pcs: 1,080 USD total, incl. shipping",
+   "want": {
+    "rows": [
+     [
+      300,
+      1080
+     ]
+    ],
+    "whole": true,
+    "currency": "USD",
+    "extra": 0
+   }
+  },
+  {
+   "group": "first",
+   "name": "1k",
+   "text": "1k pcs $2.10, 2k pcs $1.95, 5k pcs $1.80",
+   "want": {
+    "rows": [
+     [
+      1000,
+      2.1
+     ],
+     [
+      2000,
+      1.95
+     ],
+     [
+      5000,
+      1.8
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "surcharge",
+   "text": "500 pcs $3.20/pc, 1,000 pcs $2.80/pc. Second print colour +$0.15/pc.",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ],
+     [
+      1000,
+      2.8
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "two products",
+   "text": "A5: 300 pcs $3.60 each\nA4: 300 pcs $5.10 each",
+   "want": {
+    "rows": "unclear",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "no moq",
+   "text": "No MOQ, $5 each.",
+   "want": {
+    "rows": [
+     [
+      null,
+      5
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "no currency",
+   "text": "300 pcs 3.60 each, 500 pcs 3.20 each",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false
+   }
+  },
+  {
+   "group": "first",
+   "name": "rp thousand",
+   "text": "Rp 3.600/pcs utk 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3600
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "rp comma thousand",
+   "text": "Rp3,600/pcs utk 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3600
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "first",
+   "name": "1.2k total",
+   "text": "$1.2k for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "whole": true,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "weeks range",
+   "text": "300 pcs $3.60 each. Lead time: 3-4 weeks.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "days": [
+     28,
+     28
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "minggu",
+   "text": "300 pcs Rp 20.000/pcs. Estimasi selesai 2 minggu.",
+   "want": {
+    "rows": [
+     [
+      300,
+      20000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "days": [
+     14,
+     14
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "berlaku 14 hari",
+   "text": "300 pcs Rp 20.000/pcs. Harga berlaku 14 hari.",
+   "want": {
+    "rows": [
+     [
+      300,
+      20000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "until": "2027-01-06",
+    "days": "none"
+   }
+  },
+  {
+   "group": "first",
+   "name": "s/d tanggal",
+   "text": "300 pcs Rp 20.000/pcs, harga berlaku s/d 31 Januari 2027",
+   "want": {
+    "rows": [
+     [
+      300,
+      20000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "until": "2027-01-31"
+   }
+  },
+  {
+   "group": "first",
+   "name": "freight tbc",
+   "text": "300 pcs $3.60 each. Freight: TBC",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "free shipping",
+   "text": "300 pcs $3.60 each. Setup $40, free shipping.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "extra": 40
+   }
+  },
+  {
+   "group": "first",
+   "name": "two shipping options",
+   "text": "300 pcs $3.60 each. Setup $40. Shipping $50 by DHL or $20 by sea.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "extra": [
+     null,
+     60,
+     90
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "setup waived",
+   "text": "300 pcs $3.60 each. Setup $40, waived for orders over 500.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "extra": [
+     null,
+     40
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "payment terms",
+   "text": "300 pcs $3.60 each. Payment: 50% deposit, 50% before shipping.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "extra": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "cartons",
+   "text": "300 pcs $3.60 each. Packing: 50 pcs per carton, 6 cartons.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false
+   }
+  },
+  {
+   "group": "first",
+   "name": "weight",
+   "text": "300 pcs $3.60 each, weight 0.35 kg per pc",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false
+   }
+  },
+  {
+   "group": "first",
+   "name": "fob two",
+   "text": "300 pcs: USD3.60/pc, FOB Ningbo. 600pcs: USD3.30/pc",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      600,
+      3.3
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "short",
+   "text": "Hello, price EXW 3.60, MOQ 300, leadtime 24d.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "days": [
+     24,
+     24
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "ranges",
+   "text": "100-299 pcs: $4.50\n300-499 pcs: $3.60\n500+ pcs: $3.20",
+   "want": {
+    "rows": [
+     [
+      100,
+      4.5
+     ],
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "exemplar",
+   "text": "Cetak 500 exemplar Rp 17.500/eks, 1000 eks Rp 14.000/eks. Ongkir Jakarta Rp 250.000. Selesai 14 hari kerja setelah ACC proof.",
+   "want": {
+    "rows": [
+     [
+      500,
+      17500
+     ],
+     [
+      1000,
+      14000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": 250000,
+    "days": [
+     14,
+     20
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "rim not price",
+   "text": "Kertas HVS 80 gsm, ukuran 15x21 cm, isi 160 halaman. 200 buku @27.500. Plat 150.000.",
+   "want": {
+    "rows": [
+     [
+      200,
+      27500
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": 150000
+   },
+   "accepted": {
+    "rows": [
+     [
+      200,
+      27500
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "us print shop",
+   "text": "Hey! For 250 perfect bound books at 6x9 we're at $4.85 a book, 500 brings it down to $3.95. Proof is free, shipping to CA runs about $85. 8-10 business days.\n- Dana at Copper Press",
+   "want": {
+    "rows": [
+     [
+      250,
+      4.85
+     ],
+     [
+      500,
+      3.95
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 85,
+    "days": [
+     10,
+     14
+    ]
+   }
+  },
+  {
+   "group": "first",
+   "name": "euro comma",
+   "text": "300 pcs: 3,60 EUR each. 500 pcs: 3,20 EUR each. Setup 45 EUR.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "EUR",
+    "extra": 45
+   },
+   "accepted": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "EUR",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "cny",
+   "text": "RMB 18.5/pc, MOQ 500 pcs, 25 days, carton included",
+   "want": {
+    "rows": [
+     [
+      500,
+      18.5
+     ]
+    ],
+    "whole": false,
+    "currency": "CNY",
+    "days": [
+     25,
+     25
+    ]
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": 25,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "total and each",
+   "text": "Total $1,170 for 300 (that's $3.60 each plus $90 setup and freight)",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": 90
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "USD",
+    "extra": 90,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "first",
+   "name": "discount",
+   "text": "300 pcs $3.60 each, 5% off above 1,000 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "year in text",
+   "text": "Our 2026 price list: 300 pcs $3.60, 500 pcs $3.20. Prices go up in 2027.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "rejection",
+   "text": "Sorry, we don't do less than 1000 pcs. For 1000 it would be $2.40 each.",
+   "want": {
+    "rows": [
+     [
+      1000,
+      2.4
+     ]
+    ],
+    "whole": false,
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "first",
+   "name": "mixed answer",
+   "text": "Baik kak. Harga 21.500/pcs kalau 300 pcs ya, kalau 500 jadi 19.000. Setup 100rb sekali aja. Ongkir ke Medan sekitar 200rb. 10 hari jadi.",
+   "want": {
+    "rows": [
+     [
+      300,
+      21500
+     ],
+     [
+      500,
+      19000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": 300000,
+    "days": [
+     10,
+     10
+    ]
+   }
+  },
+  {
+   "group": "second",
+   "name": "kalau jadi",
+   "text": "kalau 300 21.500, kalau 500 jadi 19.000",
+   "want": {
+    "rows": [
+     [
+      300,
+      21500
+     ],
+     [
+      500,
+      19000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "jadi seg",
+   "text": "300 pcs 21.500, 500 pcs jadi 19.000/pcs ya kak",
+   "want": {
+    "rows": [
+     [
+      300,
+      21500
+     ],
+     [
+      500,
+      19000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "ambil",
+   "text": "Kalau ambil 1000 bisa 8.500 kak, 500 masih 9.500",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ],
+     [
+      1000,
+      8500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "turun",
+   "text": "Harga 9.500 untuk 500 pcs, turun jadi 8.200 kalau 1000 pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ],
+     [
+      1000,
+      8200
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "oplah",
+   "text": "Oplah 500: 17.500, oplah 1000: 14.000",
+   "want": {
+    "rows": [
+     [
+      500,
+      17500
+     ],
+     [
+      1000,
+      14000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "no rp spec",
+   "text": "Kertas HVS 80 gsm, isi 160 halaman, 200 buku 27.500 per buku",
+   "want": {
+    "rows": [
+     [
+      200,
+      27500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "no rp plain",
+   "text": "200 buku @27.500",
+   "want": {
+    "rows": [
+     [
+      200,
+      27500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "no rp list",
+   "text": "Softcover A5\n100 = 35.000\n200 = 27.500\n500 = 21.000",
+   "want": {
+    "rows": [
+     [
+      100,
+      35000
+     ],
+     [
+      200,
+      27500
+     ],
+     [
+      500,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "k suffix",
+   "text": "100pcs 35k, 200pcs 27,5k, 500pcs 21k",
+   "want": {
+    "rows": [
+     [
+      100,
+      35000
+     ],
+     [
+      200,
+      27500
+     ],
+     [
+      500,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "k spaced",
+   "text": "utk 200 pcs 27.5 rb/pcs, min order 100",
+   "want": {
+    "rows": [
+     [
+      200,
+      27500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "harga total id",
+   "text": "300 pcs total 6.450.000 kak, sudah plat, belum ongkir",
+   "want": {
+    "rows": [
+     [
+      300,
+      6450000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "dp",
+   "text": "500 pcs 9.500/pcs, DP 2.000.000 dulu ya",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "rekening",
+   "text": "500 pcs 9.500/pcs. BCA 1234567890 a.n. Budi",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "jam",
+   "text": "Bisa ambil jam 14.00 ya. 500 pcs 9.500/pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "tanggal",
+   "text": "Tgl 24 libur kak. 500 pcs 9.500/pcs, jadi tgl 10",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "alamat",
+   "text": "Alamat Jl. Merdeka No. 45 Medan 20111. 500 pcs 9.500/pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "warna",
+   "text": "Cover 4 warna, isi 1 warna, 500 pcs 9.500/pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "laminasi",
+   "text": "500 pcs 9.500/pcs, laminasi doff tambah 1.000/pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "lusin",
+   "text": "Rp 180.000 per lusin, minimal 10 lusin",
+   "want": {
+    "rows": [
+     [
+      120,
+      15000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   },
+   "accepted": {
+    "rows": [
+     [
+      120,
+      15000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null,
+    "days": null,
+    "until": null
+   },
+   "why": "One price per dozen with a smallest order of ten dozen: read as 120 pieces, the price each is divided by 12."
+  },
+  {
+   "group": "second",
+   "name": "rim",
+   "text": "HVS A4 1 rim 55.000",
+   "want": {
+    "rows": "none",
+    "whole": "any"
+   },
+   "accepted": {
+    "rows": [
+     [
+      500,
+      55000
+     ]
+    ],
+    "whole": true,
+    "currency": "IDR",
+    "extra": null,
+    "days": null,
+    "until": null
+   },
+   "why": "A ream of copy paper is read as 500 sheets for the whole sum. It is paper, not a print quote."
+  },
+  {
+   "group": "second",
+   "name": "kodi",
+   "text": "Harga 400rb per kodi, min 5 kodi",
+   "want": {
+    "rows": [
+     [
+      100,
+      20000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   },
+   "accepted": {
+    "rows": [
+     [
+      100,
+      20000
+     ]
+    ],
+    "whole": false,
+    "currency": "IDR",
+    "extra": null,
+    "days": null,
+    "until": null
+   },
+   "why": "One price per kodi (20 pieces) with a smallest order of five kodi: read as 100 pieces."
+  },
+  {
+   "group": "second",
+   "name": "box",
+   "text": "1 box isi 50 pcs harga 250.000",
+   "want": {
+    "rows": [
+     [
+      50,
+      250000
+     ]
+    ],
+    "whole": true,
+    "currency": "IDR"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "diskon id",
+   "text": "Rp 10.000/pcs, di atas 500 pcs diskon 10%",
+   "want": {
+    "rows": [
+     [
+      null,
+      10000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "harga coret",
+   "text": "Rp 12.000 promo jadi Rp 9.500/pcs min 500",
+   "want": {
+    "rows": [
+     [
+      500,
+      9500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "revisi",
+   "text": "Maaf kak salah, bukan 9.500 tapi 10.500/pcs untuk 500 pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      10500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "second",
+   "name": "dua ukuran",
+   "text": "A5 500 pcs 9.500, A6 500 pcs 7.000",
+   "want": {
+    "rows": "none",
+    "whole": "any"
+   }
+  },
+  {
+   "group": "second",
+   "name": "if you go",
+   "text": "300 would be 3.60 each, if you go 500 it's 3.20",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "drops",
+   "text": "Price drops from $3.60 to $3.20 at 500 pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "at 500 we",
+   "text": "At 300 we're $3.60. At 500 we're $3.20.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "same price",
+   "text": "Same price for 300 and 500: $3.60 each",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "dozen",
+   "text": "$43 per dozen, minimum 25 dozen",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.58333333
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [
+     [
+      300,
+      3.58333333
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "per thousand",
+   "text": "$980 per thousand, min 1,000",
+   "want": {
+    "rows": [
+     [
+      1000,
+      0.98
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "cents",
+   "text": "85 cents each for 3,000 pcs",
+   "want": {
+    "rows": [
+     [
+      3000,
+      0.85
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "cent sign",
+   "text": "3,000 pcs at 85¢ each",
+   "want": {
+    "rows": [
+     [
+      3000,
+      0.85
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "pence",
+   "text": "500 copies at 95p each, delivery £45",
+   "want": {
+    "rows": [
+     [
+      500,
+      0.95
+     ]
+    ],
+    "whole": "any",
+    "currency": "GBP"
+   }
+  },
+  {
+   "group": "second",
+   "name": "plus vat",
+   "text": "500 copies £1.95 each + VAT, delivery £45",
+   "want": {
+    "rows": [
+     [
+      500,
+      1.95
+     ]
+    ],
+    "whole": "any",
+    "currency": "GBP"
+   }
+  },
+  {
+   "group": "second",
+   "name": "vat incl",
+   "text": "250 copies £1,150 inc VAT",
+   "want": {
+    "rows": [
+     [
+      250,
+      1150
+     ]
+    ],
+    "whole": "any",
+    "currency": "GBP"
+   }
+  },
+  {
+   "group": "second",
+   "name": "aud",
+   "text": "A$4.20 each, 200 pcs",
+   "want": {
+    "rows": [
+     [
+      200,
+      4.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "AUD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "cad",
+   "text": "CA$4.20 each, 200 pcs",
+   "want": {
+    "rows": [
+     [
+      200,
+      4.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "CAD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "hkd",
+   "text": "HK$28 each for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      28
+     ]
+    ],
+    "whole": "any",
+    "currency": "HKD"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "yen",
+   "text": "¥480 each for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      480
+     ]
+    ],
+    "whole": "any",
+    "currency": null
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "inr",
+   "text": "INR 240 per piece, MOQ 300",
+   "want": {
+    "rows": [
+     [
+      300,
+      240
+     ]
+    ],
+    "whole": "any",
+    "currency": "INR"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "php",
+   "text": "PHP 180 each, 300 pcs min",
+   "want": {
+    "rows": [
+     [
+      300,
+      180
+     ]
+    ],
+    "whole": "any",
+    "currency": "PHP"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "thb",
+   "text": "120 baht each for 300",
+   "want": {
+    "rows": [
+     [
+      300,
+      120
+     ]
+    ],
+    "whole": "any",
+    "currency": "THB"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "table tabs",
+   "text": "Qty\tUnit price\tTotal\n300\t$3.60\t$1,080\n500\t$3.20\t$1,600",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "table pipes",
+   "text": "| Qty | Price |\n|---|---|\n| 300 | $3.60 |\n| 500 | $3.20 |",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "horizontal table",
+   "text": "Qty 300 500 1000\nPrice $3.60 $3.20 $2.80",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ],
+     [
+      1000,
+      2.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "slashes",
+   "text": "300/500/1000 pcs: $3.60/$3.20/$2.80",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ],
+     [
+      1000,
+      2.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "overrun",
+   "text": "300 pcs $3.60 each. +/-10% over/under run applies.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "overs",
+   "text": "300 pcs $3.60 each, we print 310 to be safe",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "page count price",
+   "text": "Printing 96 pages b/w at $0.02 per page, 300 books",
+   "want": {
+    "rows": "none",
+    "whole": "any"
+   }
+  },
+  {
+   "group": "second",
+   "name": "cover price",
+   "text": "Cover $0.80, inside $2.10, binding $0.70 per book for 300 books",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "invoice no",
+   "text": "Quote no. 2026-1201\n300 pcs $3.60 each",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "q number",
+   "text": "Quotation Q-300/26: 500 pcs, $3.20/pc",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "hs code",
+   "text": "HS code 4820.10. 500 pcs $3.20/pc",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "isbn",
+   "text": "ISBN 978-3-16-148410-0, 500 copies at $3.20",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "time",
+   "text": "Call me at 3.30 pm. 500 pcs $3.20/pc",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "deposit amount",
+   "text": "500 pcs $3.20/pc, deposit $800",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "rush fee",
+   "text": "500 pcs $3.20/pc. Rush fee $120 if you need it in 7 days, otherwise 18 days.",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "credit",
+   "text": "500 pcs $3.20/pc. We refund the $60 sample fee.",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "vol",
+   "text": "Shipping volume 0.42 cbm, 85 kg. 500 pcs $3.20/pc",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "shipping per piece",
+   "text": "500 pcs $3.20/pc, shipping $0.35/pc",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "setup per design",
+   "text": "500 pcs $3.20/pc, setup $40 per design, 2 designs",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "from",
+   "text": "Prices from $2.10",
+   "want": {
+    "rows": [
+     [
+      null,
+      2.1
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [],
+    "whole": false,
+    "currency": "",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "up to",
+   "text": "Up to 500 pcs $3.60, above 500 $3.20",
+   "want": {
+    "rows": [
+     [
+      1,
+      3.6
+     ],
+     [
+      501,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [
+     [
+      1,
+      3.6
+     ],
+     [
+      501,
+      3.2
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "less than",
+   "text": "Less than 300: $4.50. 300 or more: $3.60.",
+   "want": {
+    "rows": [
+     [
+      1,
+      4.5
+     ],
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   },
+   "accepted": {
+    "rows": [
+     [
+      1,
+      4.5
+     ],
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": false,
+    "currency": "USD",
+    "extra": null,
+    "days": null,
+    "until": null
+   }
+  },
+  {
+   "group": "second",
+   "name": "no less",
+   "text": "300 pcs minimum. $3.60.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "words number",
+   "text": "three hundred at $3.60 each",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "5 hundred",
+   "text": "5 hundred pcs $3.20 each",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "space thousand",
+   "text": "1 000 pcs $2.80 each, 2 000 pcs $2.50 each",
+   "want": {
+    "rows": [
+     [
+      1000,
+      2.8
+     ],
+     [
+      2000,
+      2.5
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "apostrophe",
+   "text": "1'000 pcs $2.80 each",
+   "want": {
+    "rows": [
+     [
+      1000,
+      2.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "total only big",
+   "text": "Total comes to $1,170 all in for 300.",
+   "want": {
+    "rows": [
+     [
+      300,
+      1170
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "reply inline",
+   "text": "> How much for 300?\n$3.60 each\n> And 500?\n$3.20 each",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "own question",
+   "text": "You: can you do 200 for $3?\nPrinter: No, 300 at $3.60 is the best we can do.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "second",
+   "name": "rejection price",
+   "text": "We can't do $3. Best is $3.60 for 300.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f1",
+   "text": "Halo kak, untuk 300 pcs harganya 18.500, kalau 500 pcs 16.000, 1.000 pcs 13.500",
+   "want": {
+    "rows": [
+     [
+      300,
+      18500
+     ],
+     [
+      500,
+      16000
+     ],
+     [
+      1000,
+      13500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f2",
+   "text": "bisa kak, 250 buku 22.000/buku. kalau ambil 500 jadi 19.500",
+   "want": {
+    "rows": [
+     [
+      250,
+      22000
+     ],
+     [
+      500,
+      19500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f3",
+   "text": "1.000 = 14.000\n2.000 = 12.500\n5.000 = 11.000",
+   "want": {
+    "rows": [
+     [
+      1000,
+      14000
+     ],
+     [
+      2000,
+      12500
+     ],
+     [
+      5000,
+      11000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f4",
+   "text": "Harga satuan 21.000 min order 300 pcs, plat 350.000 sekali bayar, ongkir 180.000",
+   "want": {
+    "rows": [
+     [
+      300,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f5",
+   "text": "300pcs 21500\n500pcs 19000\n1000pcs 16500",
+   "want": {
+    "rows": [
+     [
+      300,
+      21500
+     ],
+     [
+      500,
+      19000
+     ],
+     [
+      1000,
+      16500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f6",
+   "text": "untuk 500 pcs 9rb/pcs, 1.000 pcs 8rb/pcs",
+   "want": {
+    "rows": [
+     [
+      500,
+      9000
+     ],
+     [
+      1000,
+      8000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f7",
+   "text": "Notebook A5 custom:\n- 100 pcs: 32.000\n- 300 pcs: 24.500\n- 500 pcs: 21.000\nPengerjaan 14 hari kerja, belum ongkir",
+   "want": {
+    "rows": [
+     [
+      100,
+      32000
+     ],
+     [
+      300,
+      24500
+     ],
+     [
+      500,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f8",
+   "text": "total 5.550.000 untuk 300 pcs kak, sudah termasuk ongkir",
+   "want": {
+    "rows": [
+     [
+      300,
+      5550000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f9",
+   "text": "Rp18.500 kalau 300, kalau 1.000 bisa 14.000 kak",
+   "want": {
+    "rows": [
+     [
+      300,
+      18500
+     ],
+     [
+      1000,
+      14000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f10",
+   "text": "500 eks @ 12.750, 1.000 eks @ 10.900",
+   "want": {
+    "rows": [
+     [
+      500,
+      12750
+     ],
+     [
+      1000,
+      10900
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f11",
+   "text": "kalo 200 pcs 28k, 400 pcs 25k ya kak",
+   "want": {
+    "rows": [
+     [
+      200,
+      28000
+     ],
+     [
+      400,
+      25000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f12",
+   "text": "Min 100 pcs ya kak, harganya 45.000 per pcs",
+   "want": {
+    "rows": [
+     [
+      100,
+      45000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f13",
+   "text": "Bisa kak. 300 pcs = 21.000/pcs, 7 hari kerja, DP 50%",
+   "want": {
+    "rows": [
+     [
+      300,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f14",
+   "text": "14.000 kalau 2.000 pcs, 15.500 kalau 1.000 pcs",
+   "want": {
+    "rows": [
+     [
+      1000,
+      15500
+     ],
+     [
+      2000,
+      14000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f15",
+   "text": "oplah 1.000 harga 14.000/buku",
+   "want": {
+    "rows": [
+     [
+      1000,
+      14000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f16",
+   "text": "Total untuk 200 pcs 4.300.000 ya kak",
+   "want": {
+    "rows": [
+     [
+      200,
+      4300000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f17",
+   "text": "300 pcs 21.500 (belum ongkir), sampel 150.000",
+   "want": {
+    "rows": [
+     [
+      300,
+      21500
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f18",
+   "text": "Untuk 300 pcs kena 21.000 per pcs. Ukuran 14,8 x 21 cm, isi 100 lembar, laminasi doff",
+   "want": {
+    "rows": [
+     [
+      300,
+      21000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f19",
+   "text": "500-999 pcs 12.000, 1.000-2.999 pcs 10.500, 3.000+ 9.250",
+   "want": {
+    "rows": [
+     [
+      500,
+      12000
+     ],
+     [
+      1000,
+      10500
+     ],
+     [
+      3000,
+      9250
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "f20",
+   "text": "Harga normal 25.000, untuk kakak 22.000/pcs min 200 pcs",
+   "want": {
+    "rows": [
+     [
+      200,
+      22000
+     ]
+    ],
+    "whole": "any",
+    "currency": "IDR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t1",
+   "text": "1.000 pcs at $2.80 each, 2.000 pcs at $2.40 each",
+   "want": {
+    "rows": [
+     [
+      1000,
+      2.8
+     ],
+     [
+      2000,
+      2.4
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t2",
+   "text": "1,000 units: 1.250 each",
+   "want": {
+    "rows": [
+     [
+      1000,
+      1.25
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t3",
+   "text": "Price for 500 is 2.95 each, for 1000 it is 2.60 each",
+   "want": {
+    "rows": [
+     [
+      500,
+      2.95
+     ],
+     [
+      1000,
+      2.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t4",
+   "text": "300 books $3.60 each, 90 shipping",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t5",
+   "text": "We can do 300 at $3.45. Would 14 days be ok?",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.45
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t6",
+   "text": "Could you confirm 300 pcs at $3.60 each?",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t7",
+   "text": "Buyer: is $3 possible for 300?\nSeller: $3.40 each for 300 is my best price",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.4
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t8",
+   "text": "Not $3.20 but $3.60 each for 300 pcs, sorry for the mistake",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t9",
+   "text": "Regular price $4.20, now $3.80 each for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t10",
+   "text": "300 pcs $3.60 each, cover printing included, inside black and white",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t11",
+   "text": "Printing $2.10 each for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      2.1
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t12",
+   "text": "Cover paper 300 gsm, inside 100 gsm. 500 pcs: $2.95 each",
+   "want": {
+    "rows": [
+     [
+      500,
+      2.95
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t13",
+   "text": "500 pcs $2,450 total, 1000 pcs $4,100 total",
+   "want": {
+    "rows": [
+     [
+      500,
+      2450
+     ],
+     [
+      1000,
+      4100
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t14",
+   "text": "100/250/500 copies: £4.10/£3.20/£2.60 each",
+   "want": {
+    "rows": [
+     [
+      100,
+      4.1
+     ],
+     [
+      250,
+      3.2
+     ],
+     [
+      500,
+      2.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "GBP"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t15",
+   "text": "$3.60 each for 300, 5% off above 1000 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t16",
+   "text": "It was $3.90 last year, we can keep $3.90 for 300 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.9
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t17",
+   "text": "Over 500 pcs $3.20 each, over 1000 pcs $2.80 each",
+   "want": {
+    "rows": [
+     [
+      501,
+      3.2
+     ],
+     [
+      1001,
+      2.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t18",
+   "text": "€3,40 each for 300 pcs, €3,10 each for 500",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.4
+     ],
+     [
+      500,
+      3.1
+     ]
+    ],
+    "whole": "any",
+    "currency": "EUR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t19",
+   "text": "300 Stück 3,60 € pro Stück, 500 Stück 3,20 €",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "EUR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t20",
+   "text": "S$5.20 each for 300 pcs, S$4.80 each for 500 pcs",
+   "want": {
+    "rows": [
+     [
+      300,
+      5.2
+     ],
+     [
+      500,
+      4.8
+     ]
+    ],
+    "whole": "any",
+    "currency": "SGD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t21",
+   "text": "RM14.50 seunit untuk 300 unit, RM12.90 untuk 500 unit",
+   "want": {
+    "rows": [
+     [
+      300,
+      14.5
+     ],
+     [
+      500,
+      12.9
+     ]
+    ],
+    "whole": "any",
+    "currency": "MYR"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t22",
+   "text": "Body text printing $1.40, cover printing $0.60, binding $0.80. 300 books minimum.",
+   "want": {
+    "rows": "none",
+    "whole": "any"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t23",
+   "text": "USD 1,250 for 500 copies all in",
+   "want": {
+    "rows": [
+     [
+      500,
+      1250
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t24",
+   "text": "300 pcs x $3.60 = $1,080",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t25",
+   "text": "What about 500? I can do $3.10 for that quantity, 300 stays $3.60",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.1
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t26",
+   "text": "Our price is 3.60 for 300 and 3.20 for 500",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ],
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t27",
+   "text": "MOQ 300. Price 3.60 usd. Lead time 24d.",
+   "want": {
+    "rows": [
+     [
+      300,
+      3.6
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  },
+  {
+   "group": "fresh",
+   "name": "t28",
+   "text": "five hundred pieces at $3.20",
+   "want": {
+    "rows": [
+     [
+      500,
+      3.2
+     ]
+    ],
+    "whole": "any",
+    "currency": "USD"
+   }
+  }
+ ]
+}

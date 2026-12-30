@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zigkite | Compare supplier quotes before you order</title>
+<meta name="description" content="For small brands that get their products made. Compare two suppliers' quotes, see the cash each order needs, record the sample result and keep the decision for the reorder.">
+<link rel="canonical" href="https://zigkite.pages.dev/">
+<meta name="theme-color" content="#f3f4f5">
+<meta property="og:title" content="The cheaper quote can need more cash.">
+<meta property="og:description" content="Compare two suppliers' quotes and see how much cash each order takes. For small brands that get their products made.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zigkite.pages.dev/">
+<meta property="og:image" content="https://zigkite.pages.dev/preview.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two made-up supplier quotes for 200 units drawn as rows of bars. Harbor Goods needs 860 dollars. North Works has a 300 unit minimum and needs 1,170 dollars.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="preload" href="/fonts/IBMPlexSansCondensed-Bold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=ticket-12">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://zigkite.pages.dev/#org","name":"Zigkite","url":"https://zigkite.pages.dev/","logo":"https://zigkite.pages.dev/mark.svg","founder":{"@id":"https://zigkite.pages.dev/#juwen"},"email":"juwpegatron@gmail.com"},{"@type":"Person","@id":"https://zigkite.pages.dev/#juwen","name":"Juwen Lie","url":"https://juwenlie.pages.dev/","sameAs":["https://www.linkedin.com/in/juwenlie/"]},{"@type":"SoftwareApplication","name":"Zigkite","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","url":"https://zigkite.pages.dev/","description":"For small brands that get their products made: compare suppliers' quotes, see the cash each order needs, record sample results and keep the decision for the reorder.","publisher":{"@id":"https://zigkite.pages.dev/#org"},"offers":{"@type":"Offer","price":"29","priceCurrency":"USD","description":"Founding pilot: 30 days free on a real order, then US$29 a month per brand, whole team included."}}]}</script>
+<script src="/compare.js?v=ticket-16" defer></script>
+<script src="/back.js" defer></script>
+<script src="/paste.js?v=whole-orders-1" defer></script>
+<script src="/request.js?v=ticket-7" defer></script>
+</head>
+<body id="top">
+<header class="page top">
+<a class="brand" href="#top"><img src="/mark.svg" alt="" width="30" height="32">Zigkite</a>
+<nav aria-label="Main">
+<a class="wide" href="#how">What you keep</a>
+<a class="cost" href="#ways">Price</a>
+<a class="wide" href="#story">About</a>
+<a class="open" href="/workspace/">Open workspace</a>
+</nav>
+</header>
+
+<main>
+<section class="page pitch" aria-labelledby="pitch">
+<h1 id="pitch">The cheaper quote can need more cash.</h1>
+<p id="intro">For small brands that get their products made. See the cash each quote needs, test the sample, keep the decision for the reorder.</p>
+</section>
+
+<section class="page" id="compare" aria-labelledby="compare-title">
+<form class="ticket" id="ticket" style="--at:50%" autocomplete="off" novalidate>
+<div class="strip"><h2 id="compare-title">Compare two quotes</h2><p id="whose">Made-up. Edit units or <a href="#paste">paste a message</a>.</p></div>
+<div class="band ask">
+<div class="need">
+<label for="units">Units you need</label>
+<input id="units" inputmode="numeric" maxlength="7" value="200" aria-describedby="problem">
+</div>
+<div class="answer">
+<p class="verdict" id="finding">Harbor Goods needs <span id="difference">$310</span> less cash.</p>
+<p id="holds">From 278 units, North Works needs less.</p>
+<p id="tradeoff">For $310 more, North Works makes 100 more units. Sell all 300 and each one costs $0.40 less.</p>
+<p id="echo" aria-hidden="true">From 278 units, North Works needs less.</p>
+<p class="problem" id="problem" hidden></p>
+</div>
+</div>
+
+<div class="band axis">
+<p class="key"><span id="perSpine">Each bar is 10 units.</span> Hollow bars are extra units that the supplier’s minimum adds.</p>
+<div class="ruler"><div class="set">
+<ol id="scale" aria-hidden="true"><li><span>0</span></li><li><span>100</span></li><li><span>200</span></li><li><span>300</span></li><li><span>400</span></li></ol>
+<input type="range" id="slide" min="0" max="400" step="10" value="200" aria-label="Units you need">
+<div id="flips" aria-hidden="true"><b style="--flip:69.5%">from 278</b></div>
+</div></div>
+<p class="head" aria-hidden="true">Cash you need</p>
+</div>
+
+<div class="band printer" role="group" aria-label="First quote">
+<div class="terms">
+<input class="name" id="nameA" value="Harbor Goods" maxlength="40"><label class="which" for="nameA">First supplier</label>
+<label>Price each<input id="priceA" inputmode="decimal" maxlength="12" value="4.00"></label>
+<label>Minimum<input id="minA" inputmode="numeric" maxlength="7" value="200"></label>
+<label>Setup, freight<input id="extraA" inputmode="decimal" maxlength="12" value="60.00"></label>
+</div>
+<div class="shelf" aria-hidden="true"><div class="set" id="shelfA"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="sum">
+<p class="cash"><strong id="cashA">$860</strong> <span>in total</span></p>
+<p class="run"><span id="runA">200 units</span> <span id="eachA">$4.30 a unit</span></p>
+</div>
+</div>
+
+<div class="band printer more" role="group" aria-label="Second quote">
+<div class="terms">
+<input class="name" id="nameB" value="North Works" maxlength="40"><label class="which" for="nameB">Second supplier</label>
+<label>Price each<input id="priceB" inputmode="decimal" maxlength="12" value="3.60"></label>
+<label>Minimum<input id="minB" inputmode="numeric" maxlength="7" value="300"></label>
+<label>Setup, freight<input id="extraB" inputmode="decimal" maxlength="12" value="90.00"></label>
+</div>
+<div class="shelf" aria-hidden="true"><div class="set" id="shelfB"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i><i class="over"></i></div></div>
+<div class="sum">
+<p class="cash"><strong id="cashB">$1,170</strong> <span>in total</span></p>
+<p class="run"><span id="runB">Minimum 300 units</span> <span id="eachB">$3.90 a unit</span></p>
+</div>
+</div>
+
+<div class="band finish">
+<a class="button" id="save" href="/workspace/">Save this comparison</a>
+<button class="plain" id="quoteDownload" type="button">Share</button>
+<button class="plain" id="again" type="button">Reset</button>
+<p id="after">Save keeps this comparison in this browser. Share makes a link you can send to another person, and it opens a copy on their device. Free, no sign-in. <a href="#ways">What a team pays</a></p>
+</div>
+</form>
+<p class="unseen" id="spoken" role="status"></p>
+<noscript><p class="aside">Turn on JavaScript to change the numbers. The figures above are a made-up example.</p></noscript>
+</section>
+
+<section class="page" id="paste" aria-labelledby="paste-title">
+<div class="see-head">
+<h2 id="paste-title">Paste what the supplier wrote.</h2>
+<p>Suppliers answer in chats and emails. Zigkite picks out the prices, the extra costs and the lead time, keeps their words next to each number and lists what is still missing.</p>
+</div>
+<form class="ticket" id="letter" data-reader="/workspace/assets/quotes-fd6234bcfb6b.js" autocomplete="off" novalidate>
+<div class="strip"><h3 id="letter-title">Reply from North Works</h3><p id="origin">Made-up message. Paste your own over it.</p></div>
+<div class="sides">
+<div class="theirs">
+<label for="message">Their message</label>
+<textarea id="message" rows="12" maxlength="20000" spellcheck="false">Hi! Thanks for asking.
+For the canvas tote bag, 12 oz, sewn:
+300 pcs $3.60 each
+500 pcs $3.20
+1,000 pcs $2.80
+Setup 40, freight 50.
+It takes 24 days once you approve the sample.
+Tom, North Works</textarea>
+<p>It reads English and Indonesian. For two suppliers, give each one a line that starts with the name.</p>
+</div>
+<div class="read">
+<p class="verdict" id="starts">North Works starts at $1,170 in total.</p>
+<p class="behind" id="behind">300 × $3.60 + $90 setup and freight</p>
+<ul id="remarks" hidden></ul>
+<table id="list" role="table" aria-label="Prices in the message">
+<thead role="rowgroup"><tr role="row"><th role="columnheader">Units</th><th role="columnheader">Price each</th><th role="columnheader">Total</th><th role="columnheader">In their words</th></tr></thead>
+<tbody id="prices" role="rowgroup">
+<tr role="row"><td role="cell">300</td><td role="cell">$3.60</td><td role="cell">$1,170</td><td role="cell">“300 pcs $3.60 each”</td></tr>
+<tr role="row"><td role="cell">500</td><td role="cell">$3.20</td><td role="cell">$1,690</td><td role="cell">“500 pcs $3.20”</td></tr>
+<tr role="row"><td role="cell">1,000</td><td role="cell">$2.80</td><td role="cell">$2,890</td><td role="cell">“1,000 pcs $2.80”</td></tr>
+</tbody>
+</table>
+<dl id="facts">
+<div><dt>Setup, freight, in each total</dt><dd>$90</dd><dd>“Setup 40, freight 50”</dd></div>
+<div><dt>Lead time</dt><dd>24 days</dd><dd>“It takes 24 days once you approve the sample”</dd></div>
+<div><dt>Material</dt><dd hidden></dd><dd>“canvas tote bag, 12 oz, sewn”</dd></div>
+</dl>
+<div class="still" id="still">
+<p><span class="box" id="asked" aria-hidden="true"></span><span id="missing">Still to ask: how long the price holds.</span></p>
+<button class="plain" id="ask" type="button" hidden>Copy the question</button>
+</div>
+</div>
+</div>
+<div class="finish">
+<a class="button" id="keep" href="/workspace/#reply">Save this quote</a>
+<button class="plain" id="wipe" type="button" hidden>Clear</button>
+<p>The message is read on this device. Nothing is sent.</p>
+</div>
+</form>
+<p class="unseen" id="heard" role="status"></p>
+<noscript><p class="aside">Turn on JavaScript to read your own message. The one above is a made-up example.</p></noscript>
+</section>
+
+<section class="page split" id="how" aria-labelledby="how-title">
+<div class="say">
+<h2 id="how-title">When you reorder, you will want this page.</h2>
+<p>Zigkite keeps one page for each order: what buyers said about the price, what each supplier quoted, what the sample had to pass and why you chose. The next order starts from those numbers.</p>
+<p>It never places an order or messages a supplier. That stays with you.</p>
+</div>
+<div class="record">
+<div class="strip"><h3>Canvas tote bag</h3><p>First order, made-up example</p></div>
+<dl>
+<div><dt>Price test</dt><dd>3 of 3 buyers said yes at $12.</dd></div>
+<div><dt>Plan</dt><dd>200 units, $1,000 to spend, needed within 30 days.</dd></div>
+<div><dt>Quotes</dt><dd>
+<table>
+<tr><th scope="row">Harbor Goods</th><td>18 days</td><td class="sum-up">$860</td><td><span class="box on" aria-hidden="true"></span>Chosen</td></tr>
+<tr><th scope="row">North Works</th><td>24 days</td><td class="sum-up">$1,170</td><td class="off">$170 over budget</td></tr>
+</table></dd></div>
+<div><dt>Sample</dt><dd>Must carry 10 kg for 60 seconds without a loose seam.
+<span class="ticks"><span><span class="box on" aria-hidden="true"></span>Passed</span><span class="off"><span class="box" aria-hidden="true"></span>Failed</span></span></dd></div>
+<div><dt>Decision</dt><dd>Harbor Goods. The double-sewn handles held, and $140 is left for packaging.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="page" id="see" aria-labelledby="see-title">
+<div class="see-head">
+<h2 id="see-title">The same order in Zigkite.</h2>
+<p>A real screen with made-up data. Each step shows what is done and what is still open, so you know what to settle before you pay.</p>
+</div>
+<figure class="screen">
+<figcaption class="strip"><h3>Canvas tote bag</h3><p>Workspace, Plan step</p></figcaption>
+<picture>
+<source media="(max-width:640px)" srcset="/screen-phone.webp?v=22b7be0d" width="354" height="683">
+<img src="/screen-wide.webp?v=056f74cf" width="1156" height="707" loading="lazy" alt="The tote bag order in the workspace. Price test, Plan, Quotes and Sample are ticked, Decision is still open. Ready for your decision. Cash you need $860. Budget left $140. Paid back after 86 sales. Left over if all sell $1,140.">
+</picture>
+</figure>
+</section>
+
+<section class="page" id="ways" aria-labelledby="ways-title">
+<h2 id="ways-title">What it costs, and where your orders are kept.</h2>
+<div class="ways">
+<article>
+<h3>In this browser</h3>
+<p class="price">Free</p>
+<p>For one person on one device. No sign-in. Share an order as a link to open a copy on another phone. Clearing your browser data erases your orders, so download a backup now and then.</p>
+<a class="plain" href="/workspace/">Open workspace</a>
+</article>
+<article>
+<h3>With your Google account</h3>
+<p class="price">30 days free<small>No card, nothing renews by itself</small></p>
+<p>For one person. Your orders are kept in a private workspace hosted with Google. After the 30 days you can still read and export them.</p>
+<a class="plain" id="start-personal-trial" href="https://script.google.com/macros/s/AKfycbxCgcISsRTZJy534XC3FhQDiA8DGuG4i73QwFd1SoMJRafXySiY9QLKvXO_13SGHg9Q_Q/exec">Start 30 days</a>
+</article>
+<article>
+<h3>With your team</h3>
+<p class="price">US$29 a month per brand<small>The first 30 days are free</small></p>
+<p>The founding pilot, for 10 brands with a real order coming up. Everyone on your team works on the same order page.</p>
+<a class="plain" href="#pilot">Ask for a place</a>
+</article>
+</div>
+</section>
+
+<section class="page" id="pilot" aria-labelledby="pilot-title">
+<div class="sheet">
+<div class="say">
+<h2 id="pilot-title">Bring your next real order.</h2>
+<p>The pilot suits brands that order a few hundred to a few thousand units at a time: bags, clothing, skincare, homeware, notebooks and more.</p>
+<ul>
+<li>30 days free on one real order, then US$29 a month for the whole brand.</li>
+<li>The first 10 brands always keep that price.</li>
+<li>The 30 days start when we agree on them, not when you send this.</li>
+<li>No card, and nothing renews by itself.</li>
+</ul>
+</div>
+<div class="reply">
+<form id="inquiry" novalidate>
+<label for="brand">Brand</label>
+<input id="brand" name="brand" maxlength="64" autocomplete="organization" required>
+<label for="product">What are you having made?</label>
+<input id="product" name="product" maxlength="100" placeholder="Steel bottle, 500 units" required>
+<label for="timing">When is your next order? <span>Optional</span></label>
+<select id="timing" name="timing">
+<option value="">Choose one</option>
+<option>This month</option>
+<option>In 1 to 3 months</option>
+<option>Later this year</option>
+<option>It is a reorder</option>
+</select>
+<label for="quotes">Where are you now? <span>Optional</span></label>
+<textarea id="quotes" name="quotes" maxlength="240" rows="3" placeholder="Two supplier quotes, waiting for samples"></textarea>
+<button class="button" type="submit">Preview the email</button>
+<p>This writes an email for you to check and send from your own mail app. Keep private prices out of it. You may get one automatic reply first, then Juwen answers.</p>
+</form>
+<div id="draft" hidden>
+<h3 id="ready" tabindex="-1">Your email, not sent yet</h3>
+<p>To juwpegatron@gmail.com. Press Send in your mail app to ask for a place. No account opens by itself.</p>
+<pre id="body"></pre>
+<div class="row"><a class="button" id="send" href="mailto:juwpegatron@gmail.com">Open mail app</a><button class="plain" id="copy" type="button">Copy text</button><button class="plain" id="edit" type="button">Edit</button></div>
+<p id="notice" role="status"></p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="page last">
+<section id="story" aria-labelledby="story-title">
+<h2 id="story-title"><span>I’m Juwen Lie.</span> <span>I’m building Zigkite after work.</span></h2>
+<p>A small brand decides a lot from one spreadsheet and a chat thread: which supplier, how much cash, whether the sample is good enough, what to change on the reorder. I’m building one place for those answers, starting with a few brands’ real orders.</p>
+<p>If you get products made, I’d like to hear how you choose a supplier today, even if you never use Zigkite.</p>
+<p><a href="mailto:juwpegatron@gmail.com?subject=How%20we%20choose%20a%20supplier">Write to me</a> or find me on <a href="https://www.linkedin.com/in/juwenlie/">LinkedIn</a>. More of my work is at <a href="https://juwenlie.pages.dev/">juwenlie.pages.dev</a>.</p>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+<h2 id="faq-title">Before you start</h2>
+<dl class="answers">
+<div><dt>Where do my numbers go?</dt><dd>Nowhere. The comparison runs in your browser, and a pasted message is read there too. Saving keeps them in this same browser. Share makes a link with the numbers inside it, and whoever has the link can read them. Only the Google and team workspaces need a sign-in, and only what you add there is stored there.</dd></div>
+<div><dt>What happens after 30 days?</dt><dd>You decide. There is no automatic charge, and paid access is not open yet. You can export your orders before and after the 30 days.</dd></div>
+<div><dt>Does Zigkite talk to my supplier?</dt><dd>No. It can write the request for a quote, and you send it yourself. It never places an order.</dd></div>
+<div><dt>Do I need AI or special software?</dt><dd>No. It runs in the browser on a computer or a phone. Messages are read by fixed rules, so you see the supplier’s own words next to every number.</dd></div>
+</dl>
+</section>
+</div>
+</main>
+
+<footer class="page foot"><span>Zigkite, built by Juwen Lie</span><a href="mailto:juwpegatron@gmail.com">juwpegatron@gmail.com</a><a href="#top">Back to top</a></footer>
+</body>
+</html>
