@@ -1126,7 +1126,7 @@ function firstComparison(){
     <header class="strip"><h2>Try a made-up order first</h2><p>Practice only. Nothing is saved or ordered.</p></header>
     ${lead(plan.name,`${plan.need} units, ${cash(cents(plan.budget))} budget`,`${selected.q.vendor} needs ${gap} less cash.`,reason,
       button('View quotes','explore')+button('Try sample check','tryTest')+button('Try a price test','tryDemand'),
-      `<label class="tick"><input id="tryMinimum" type="checkbox" ${smallerMinimum?'checked':''}><span>What if North Press accepts ${plan.need} units?</span></label>`)}
+      `<label class="tick"><input id="tryMinimum" type="checkbox" ${smallerMinimum?'checked':''}><span>What if North Works accepts ${plan.need} units?</span></label>`)}
     ${cashBars(plan,bars)}
   </section>`;
 }
@@ -1628,6 +1628,28 @@ function setupPaste(need,tested){
     }
     const p=current();
     const found=Q.read(message.value,{currency:p.currency,today:today(),price:typed(p,'price')||0,product:p.name,need:need()});
+    const lot=Q.packOrder(message.value,found,need());
+    if(lot&&lot.issue){
+      // Do not fill a per-piece row from unconfirmed pack terms or leave an older price in the open draft.
+      $('priceRows').innerHTML=priceRow({min:'',price:''},0);
+      showSource([modal.querySelector('[name=extra]')]);
+      modal.querySelector('[name=extra]').value='';
+      $('readResult').textContent=lot.issue;
+      $('readResult').hidden=false;
+      $('pasteNote').textContent='Check the pack terms before saving.';
+      return;
+    }
+    if(lot){
+      found.rows=[{min:lot.units,price:lot.goodsCents/100,from:`${lot.packs} whole packs of ${lot.size}; goods before extras.`}];
+      found.whole=true;
+      found.notes.push(`Fixed order for ${lot.units} pieces. Read the pack quote again if the planned quantity changes.`);
+    }
+    if(found.rows.length&&!found.extra){
+      const extraField=modal.querySelector('[name=extra]');
+      extraField.value='';
+      delete extraField.dataset.read;
+      showSource([extraField]);
+    }
     const {notes,filled,kept,empty,currency}=fillQuote(found,tested);
     const count=found.rows.filter(row=>row.price!==null).length;
     const title=count?`${count} ${count===1?'price':'prices'} read from the message`:filled.length?'No prices in this message':'Nothing found to fill in';
@@ -1793,8 +1815,17 @@ function sentComparison(){
     const sent=new URLSearchParams(location.hash.slice('#compare?'.length));
     const need=Number(sent.get('need'));
     const quotes=sent.getAll('quote').map(row=>{
-      const [vendor,unit,min,extra]=JSON.parse(row);
-      return {...quote(vendor,unit,min,extra,1),estimate:true};
+      const [vendor,unit,min,extra,pack]=JSON.parse(row);
+      const parsed={...quote(vendor,unit,min,extra,1),estimate:true};
+      if(pack!==undefined){
+        if(!Array.isArray(pack)||pack.length!==3)throw Error('Incomplete pack terms');
+        const lot=Q.wholePackBill(need,...pack);
+        if(!lot||!Q.validPrices(parsed)||min!==lot.minimum*lot.size||Q.goods(unit,lot.size)!==lot.centsPerPack)throw Error('Check pack terms');
+        Object.assign(parsed,Q.priceLines([{min:lot.units,price:lot.goodsCents/100}],true),{
+          ref:`${lot.packs} whole packs of ${lot.size}, priced for ${need} pieces needed. Reconfirm for another quantity.`
+        });
+      }
+      return parsed;
     });
     return whole(need)&&quotes.length===2&&quotes.every(validQ)?{need,quotes}:null;
   }catch{return null;}
@@ -1802,7 +1833,7 @@ function sentComparison(){
 function saveComparison({need,quotes}){
   const draft={...product(),need,quotes};
   dialog('Save this comparison',`<dl class="facts">${quotes.map(q=>`<div><dt>${esc(q.vendor)}</dt>
-      <dd>${eachCash(cents(q.unit),draft)} each, minimum ${many(q.min)}, ${cash(cents(q.extra),draft)} setup and freight</dd></div>`).join('')}</dl>
+      <dd>${q.runs?`${cash(Q.goods(q.unit,q.min),draft)} for ${many(q.min)} pieces. ${esc(q.ref)}`:`${eachCash(cents(q.unit),draft)} each, minimum ${many(q.min)}`}; ${cash(cents(q.extra),draft)} setup and freight</dd></div>`).join('')}</dl>
     <p>Give the order a name, so you find it again. It is saved in this browser. Other devices do not show it: share the order or use a backup file to open it there.</p>
     <div class="zpFields">${field('Product name','name','',{wide:true})}
       ${field(unitsWanted,'need',need,qty)}${budgetField('','Cash budget in USD')}</div>
@@ -1812,6 +1843,7 @@ function saveComparison({need,quotes}){
       p.pick=assess(p,p.quotes[1]).cost<assess(p,p.quotes[0]).cost?1:0;
       return addProduct(p);
     });
+  if(quotes.some(q=>q.runs))modal.querySelector('[name=need]').readOnly=true;
   // Once this is saved or closed, a reload should not ask again.
   modal.addEventListener('close',()=>history.replaceState(null,'',location.pathname+location.search),{once:true});
 }

@@ -1126,7 +1126,7 @@ function firstComparison(){
     <header class="strip"><h2>Try a made-up order first</h2><p>Practice only. Nothing is saved or ordered.</p></header>
     ${lead(plan.name,`${plan.need} units, ${cash(cents(plan.budget))} budget`,`${selected.q.vendor} needs ${gap} less cash.`,reason,
       button('View quotes','explore')+button('Try sample check','tryTest')+button('Try a price test','tryDemand'),
-      `<label class="tick"><input id="tryMinimum" type="checkbox" ${smallerMinimum?'checked':''}><span>What if North Press accepts ${plan.need} units?</span></label>`)}
+      `<label class="tick"><input id="tryMinimum" type="checkbox" ${smallerMinimum?'checked':''}><span>What if North Works accepts ${plan.need} units?</span></label>`)}
     ${cashBars(plan,bars)}
   </section>`;
 }
