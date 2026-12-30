@@ -4,7 +4,7 @@ Compare supplier quotes by the cash you actually need, then keep the order, the 
 
 **Live: https://zigkite.pages.dev**
 
-![A made-up example: the cheaper unit price needs more cash](site/preview.png)
+![Demo with made-up suppliers: the cheaper unit price needs more cash, then a pasted message is read](media/demo.gif)
 
 ## What it does
 
